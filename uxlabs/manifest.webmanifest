@@ -1,6 +1,6 @@
 {
-  "name": "Open UX Kit",
-  "short_name": "Open UX Kit",
+  "name": "uxlabs",
+  "short_name": "uxlabs",
   "description": "Free, local-first UX research methods. Everything stays on your device.",
   "start_url": "./#home",
   "scope": "./",
