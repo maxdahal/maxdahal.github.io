@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found</title>
+  <meta name="robots" content="noindex">
+  <script>
+    // A mistyped uxlabs address opens uxlabs instead of a dead end.
+    if (location.pathname.indexOf("/uxlabs/") === 0) location.replace("/uxlabs/");
+  </script>
+</head>
+<body style="font-family: system-ui, sans-serif; padding: 40px; line-height: 1.5;">
+  <h1 style="font-size: 24px;">Page not found</h1>
+  <p>That address doesn't exist. <a href="/">Go to the homepage</a>.</p>
+</body>
+</html>
