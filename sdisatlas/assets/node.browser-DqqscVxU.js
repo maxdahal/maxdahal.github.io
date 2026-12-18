@@ -1,1 +1,0 @@
-import{A as o}from"./claude-B8KEpUuH.js";import"./index-BRmn0r6O.js";function n(e){return new Proxy({},{get(i,t){if(typeof t!="symbol")throw new o(`\`${e}.${t}\` is not available in this environment; it needs a Node.js-compatible runtime`)}})}const s=n("fs"),f=n("path");export{s as fs,f as path};
