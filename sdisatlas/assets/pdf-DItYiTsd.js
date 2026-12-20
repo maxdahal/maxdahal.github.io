@@ -1,4 +1,0 @@
-import{_ as m}from"./index-KlF1WW6V.js";async function w(p){const s=await m(()=>import("./pdf-Vuf_RiOE.js"),[],import.meta.url),f=await m(()=>import("./pdf.worker.min-BqLjsLhF.js"),[],import.meta.url);s.GlobalWorkerOptions.workerSrc=f.default;const n=await s.getDocument({data:new Uint8Array(await p.arrayBuffer())}).promise,i=[];for(let r=1;r<=n.numPages;r++){const d=await(await n.getPage(r)).getTextContent();let t="",a=null;const o=[];for(const e of d.items){if(!("str"in e))continue;const u=Math.round(e.transform[5]);if(a!==null&&Math.abs(u-a)>2&&(o.push(t.trim()),t=""),t+=(t&&!t.endsWith(" ")&&e.str&&!e.str.startsWith(" ")?" ":"")+e.str,e.hasEOL){o.push(t.trim()),t="",a=null;continue}a=u}t.trim()&&o.push(t.trim()),i.push(o.filter(Boolean).join(`
-`))}const c=n.numPages;await n.destroy();const l=i.join(`
-
-`),g=l.replace(/\s/g,"").length/Math.max(1,c);return{text:l,pages:c,looksScanned:g<80}}export{w as readPdf};
