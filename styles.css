@@ -15,7 +15,7 @@
   --tertiary-container: #fbd9f6;
   --on-tertiary-container: #3b0a37;
   --surface: #e7e4dd;
-  --surface-lowest: #f7f5f0;
+  --surface-lowest: #ece9e3;
   --surface-container: #efede7;
   --surface-high: #e3e0d9;
   --on-surface: #1f1f1f;
@@ -95,7 +95,7 @@ main { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 .intro { display: grid; justify-items: center; gap: 20px; padding: clamp(56px, 9vw, 104px) 0 clamp(40px, 6vw, 64px); text-align: center; }
 .chip {
   display: inline-flex; align-items: center; gap: 8px; min-height: 32px; padding: 0 12px;
-  border: 1px solid var(--outline-variant); border-radius: 8px; background: var(--surface-lowest);
+  border: 1px solid var(--outline-variant); border-radius: 8px; background: transparent;
   color: var(--on-surface-variant); font-size: 0.875rem;
 }
 .chip i { width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
@@ -169,3 +169,8 @@ main, .foot__in { max-width: 1200px; }
 .lead { max-width: 40rem; font-size: clamp(1.125rem, 1rem + 0.4vw, 1.375rem); line-height: 1.45; }
 .proj h3 { font-size: clamp(1.625rem, 1.3rem + 1vw, 2.25rem); font-weight: 500; letter-spacing: -0.01em; }
 @media (max-width: 760px) { .top__in { height: 64px; } .top__links a { font-size: 1rem; } }
+
+/* Light mode: the intro chip is a real pill, a slightly darker fill than the page and no border,
+   matching the portfolio's "Available" pill, in both themes. */
+.chip { border: 0; border-radius: 999px; padding: 0 14px; background: #d9d5cd; }
+@media (prefers-color-scheme: dark) { .chip { background: var(--surface-high); } }
