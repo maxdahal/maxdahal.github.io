@@ -14,10 +14,10 @@
   --on-primary-container: #041e49;
   --tertiary-container: #fbd9f6;
   --on-tertiary-container: #3b0a37;
-  --surface: #e7e4dd;
-  --surface-lowest: #ece9e3;
-  --surface-container: #efede7;
-  --surface-high: #e3e0d9;
+  --surface: #f3efea;
+  --surface-lowest: #edece9;
+  --surface-container: #e7e6e3;
+  --surface-high: #e1e0dd;
   --on-surface: #1f1f1f;
   --on-surface-variant: #444746;
   --outline: #747775;
@@ -172,5 +172,10 @@ main, .foot__in { max-width: 1200px; }
 
 /* Light mode: the intro chip is a real pill, a slightly darker fill than the page and no border,
    matching the portfolio's "Available" pill, in both themes. */
-.chip { border: 0; border-radius: 999px; padding: 0 14px; background: #d9d5cd; }
+.chip { border: 0; border-radius: 999px; padding: 0 14px; background: #d8d7d3; }
 @media (prefers-color-scheme: dark) { .chip { background: var(--surface-high); } }
+
+/* Light mode (Dec 22, matching the portfolio): labs.google's plain off-white #F3EFEA, near-neutral
+   grey surfaces, no grain. Dark mode keeps its grain. */
+body::after { opacity: 0; }
+@media (prefers-color-scheme: dark) { body::after { opacity: 1; } }
